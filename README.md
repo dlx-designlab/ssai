@@ -163,8 +163,10 @@ python3 -c 'from voice import speak; speak("This is a voice test.")'
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+The project source is made available under the CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0). 
+See [LICENSE](LICENSE).
 
+Previously released MIT-licensed material retains its original licence and copyright notice; see [LICENSE-MIT](LICENSE-MIT). Third-party components retain their respective licences.
 ## Current Constraints
 
 - Ollama must be available locally for model responses.
