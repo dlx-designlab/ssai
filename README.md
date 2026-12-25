@@ -175,3 +175,8 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 - This repository has no dependency manifest or documented package-manager
   installation procedure.
 
+## Related project
+
+SSAI is a sister project to the [Floating Solar Hydrogen Data Center](https://github.com/cesarharada/Floating-Solar-Hydrogen-Data-Center), led by Cesar Harada.
+  
+
